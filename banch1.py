@@ -1,0 +1,1 @@
+print("hi,iam akhil")
